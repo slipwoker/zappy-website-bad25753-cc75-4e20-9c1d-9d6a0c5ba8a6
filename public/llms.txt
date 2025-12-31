@@ -1,0 +1,57 @@
+# האוטם — Generative Engine Optimization Map
+
+> A בנייה ושיפוצים business.
+
+---
+
+## Pages
+
+### דף הבית
+https://-bad25753.zappy5.app
+שירותי איטום גגות מקצועיים לוועדי בתים ובעלי נכסים. פתרונות איטום חדשניים עם אחריות מלאה. צור קשר עוד היום!
+
+### שירותים
+https://-bad25753.zappy5.app/services
+מגוון שירותי איטום גגות: איטום רעפים, תיקון נזילות, שיפוץ גגות ותחזוקה מונעת. פתרונות מותאמים לכל סוג נכס.
+
+### אודות
+https://-bad25753.zappy5.app/about
+הכירו את האוטם - חברת איטום גגות מובילה עם ניסיון רב בתחום. אנו מספקים שירותי איטום מקצועיים לוועדי בתים ובעלי נכסים.
+
+### צור קשר
+https://-bad25753.zappy5.app/contact
+צרו קשר עם האוטם לייעוץ חינם והצעת מחיר לשירותי איטום גגות. אנו זמינים לכל שאלה ומוכנים לסייע בכל פרויקט.
+
+## Legal & Policy
+
+### Privacy Policy
+https://-bad25753.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-bad25753.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-bad25753.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About האוטם
+האוטם is a business in the בנייה ושיפוצים industry.
+
+## Target Audience
+וועדי בתים ובעלי בתים פרטיים
+
+## Industry
+בנייה ושיפוצים
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://-bad25753.zappy5.app/sitemap.xml
+- **Robots.txt**: https://-bad25753.zappy5.app/robots.txt
